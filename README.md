@@ -15,7 +15,7 @@ Focus & Task Tracker is a browser-based productivity web application built with 
 
 ## Visual & Demo Walkthrough
 ### Application Screenshot
-![Focus and Task Tracker Interface](./screenshot.png)
+![Focus and Task Tracker Interface](./screenshot .png)
 
 ### Video Walkthrough (1+ Minute with Voice-Over)
 Watch the demo walkthrough here: [Project Demo Video](PASTE_YOUR_PUBLIC_VIDEO_LINK_HERE)
